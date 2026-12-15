@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm --prefix frontend ci && npm --prefix frontend run build",
+  "functions": {
+    "main.py": {
+      "excludeFiles": "{frontend/node_modules/**,frontend/src/**,data/raw/**,tests/**}"
+    }
+  }
+}
