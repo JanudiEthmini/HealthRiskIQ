@@ -1,0 +1,2 @@
+model,test_year,MAE,RMSE,WAPE_pct,Bias_pct,Actual_Claims,Predicted_Claims
+Poisson-Gamma GLM,2025,22767.29,29485.08,79.8,6.72,28529850.39,30447789.27
